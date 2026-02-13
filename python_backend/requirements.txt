@@ -1,0 +1,7 @@
+fastapi
+python-multipart
+uvicorn
+pypandoc
+cloudinary
+beautifulsoup4
+lxml
